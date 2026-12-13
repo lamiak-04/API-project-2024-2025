@@ -1,7 +1,4 @@
-# Progetto di Algoritmi e Principi dell'Informatica  
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)  
-Progetto di Algoritmi e Principi dell'Informatica realizzato per l'omonimo corso a Ingegneria Informatica (Politecnico di Milano) per l'anno accademico 2024-2025.  
-È stato implementato l'algoritmo di Dijkstra per il calcolo del cammino minimo tra due esagoni.  
-  
-# Licenza  
-Il progetto è rilasciato sotto licenza **MIT**.
+# Algorithms and Principles of Computer Science Project
+
+Project developed for the _Algorithms and Principles of Computer Science_ course in Computer Engineering at Politecnico di Milano (2024–2025 academic year).  
+Implemented _Dijkstra's algorithm_ to compute the shortest path between two hexagons.
